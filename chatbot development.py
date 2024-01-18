@@ -53,6 +53,8 @@ def greet(sentence):
 from sklearn.feature_extraction.text import    TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
+import utils.transport
+import utils.session
 def response(user_response):
    robo1_response=''
    TfidfVec=TfidfVectorizer(tokenizer=LemNormalize,stop_words='english')
